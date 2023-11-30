@@ -2,9 +2,9 @@
 
 | Integrantes    | Correo       | 
 |------------- |-------------------|
-| << Cesar Leonardo Rodriguez Leon >> | << crodriguezle@unal.edu.co >> |
-| << Diego Fernando Carvajal Lagos >> | << dicarvajall@unale.edu.co >> |
-| << Jhohan Rodriguez  >> | << jhrodriguez@unal.edu.co >> |
+| Cesar Leonardo Rodriguez Leon  |  crodriguezle@unal.edu.co  |
+|  Diego Fernando Carvajal Lagos |  dicarvajall@unale.edu.co  |
+|  Jhohan Rodriguez  |  jhrodriguez@unal.edu.co  |
 
 ## Introduccion
 Este proyecto que tiene como objetivo central crear una cultura positiva alrededor de las basuras, en esto se trata sobre el reciclaje y el manejo de las basuras. con el objetivo de lograr esto se crea un "artefacto" que sea didactico y que llame la atención de niños entre los 5 a 7 años.
